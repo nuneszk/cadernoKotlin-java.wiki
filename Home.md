@@ -13,9 +13,7 @@
 
 * Para fazer contas iremos usar o mesmo codigo sem estar entre aspas, com aspas ele ira exibir como um texto normal:
 
-    // aqui exibe os caracteres
     println("5+2");
-    //aqui faz a soma
     println(50+10);
 
 ### Temos a funçao 'Print' para poder deixar na mesma linha textos que queira encrementar depois:
