@@ -11,6 +11,14 @@
         println("ola mundo");
     }
 
+* Para fazer contas iremos usar o mesmo codigo sem estar entre aspas, com aspas ele ira exibir como um texto normal:
+
+        // aqui exibe os caracteres
+    println("5+2");
+        //aqui faz a soma
+    println(50+10);
+
+
 
 
 
