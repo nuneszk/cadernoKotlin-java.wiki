@@ -21,15 +21,15 @@
 ### Temos a funçao 'Print' para poder deixar na mesma linha textos que queira encrementar depois:
 
     print("ola ")
-    print("mundo")
+    print("mundo,")
         Resultado: ola mundo 
 
 ### Variaveis em ketlin
 
-    var primeiroNome = "Wendell";
+    var primeiroNome = "tudo bem?";
         //Para fazer a exibição vamos usar o 'printl' com o nome da variavel
     println(primeiroNome);
-
+        Resultado: ola mundo, tudo bem?
 
 
 
