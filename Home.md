@@ -10,6 +10,8 @@
         // isso e um comentario em kotlin
         println("ola mundo");
     }
+        Resultado: ola mundo
+
 ### Para fazer contas iremos usar o mesmo codigo sem estar entre aspas, com aspas ele ira exibir como um texto normal:
 
     println("5+2");
