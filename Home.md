@@ -31,6 +31,13 @@
     println(primeiroNome);
         Resultado: ola mundo, tudo bem?
 
+### Para fazer uma variavel definitiva iremos usar o codigo "var"
+
+    var n1=5;
+    println(n1);
+        Resultado: 5
+
+
 
 
 
