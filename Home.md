@@ -15,6 +15,7 @@
 
     println("5+2");
     println(50+10);
+        Resultado = 60
 
 ### Temos a funçao 'Print' para poder deixar na mesma linha textos que queira encrementar depois:
 
