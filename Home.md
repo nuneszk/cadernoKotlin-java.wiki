@@ -18,6 +18,12 @@
     //aqui faz a soma
     println(50+10);
 
+### Temos a funçao 'Print' para poder deixar na mesma linha textos que queira encrementar depois:
+
+    print("ola ")
+    print("mundo")
+        Resultado: ola mundo 
+
 
 
 
