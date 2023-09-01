@@ -24,6 +24,13 @@
     print("mundo")
         Resultado: ola mundo 
 
+### Variaveis em ketlin
+
+    var primeiroNome = "Wendell";
+        //Para fazer a exibição vamos usar o 'printl' com o nome da variavel
+    println(primeiroNome);
+
+
 
 
 
