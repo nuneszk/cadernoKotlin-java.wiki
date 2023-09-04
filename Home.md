@@ -46,6 +46,29 @@
 ### Em seguida iremos abrir o windows Powershell 
 * "para achar pesquise na barra de pesquisa do seu computador windows"
 
+### Verificar se a o JRE e o JDK instalado na maquina e se estão na mesma versão.
+* Para verificar iremos digitar o seguinte comando: "LS" Para abrir os dowlods do dispositivo.
+* Para achar o JRE iremos digitar "java -version" 
+* Para achar o JDK iremos digitar "javac -version"
+
+### Abrir o dr java para execultar os comandos 
+* Para abrir o dr java vamos colocar "cd downldouns" para abrir a pasta de downlouds
+* Iremos colocar em seguida o codigo para abrilo ".\drjava-beta"
+
+### Como colocar o texto "Ola mundo" no java
+* Vamos colocar o codigo que exibira no JAva:
+
+    public class Main {
+        public static void main(String[] args) {
+        String ola = "Ola mundo"; // criar uma variavel de texto
+        System.out.println(ola); // imprimir a varaiavel na tela
+  }
+}
+
+
+
+
+
 
 
 
