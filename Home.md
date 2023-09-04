@@ -61,9 +61,7 @@
     public class Main {
         public static void main(String[] args) {
         String ola = "Ola mundo"; // criar uma variavel de texto
-        System.out.println(ola); // imprimir a varaiavel na tela
-  }
-}
+        System.out.println(ola); // imprimir a varaiavel na tela }}
 
 
 
