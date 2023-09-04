@@ -56,7 +56,7 @@
 * Iremos colocar em seguida o codigo para abrilo ".\drjava-beta"
 
 ### Como colocar o texto "Ola mundo" no java
-* Vamos colocar o codigo que exibira no JAva:
+
 
     public class Main {
         public static void main(String[] args) {
