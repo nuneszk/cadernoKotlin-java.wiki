@@ -38,6 +38,15 @@
         Resultado: 5
 
 
+# ATIVIDADE 3 - Criação de ola mundo em Java
+
+### Para começar iremos baixar o Dr java na sua maquina, usando o link a seguir: 
+* https://sourceforge.net/projects/drjava/
+
+### Em seguida iremos abrir o windows Powershell 
+* "para achar pesquise na barra de pesquisa do seu computador windows"
+
+
 
 
 
