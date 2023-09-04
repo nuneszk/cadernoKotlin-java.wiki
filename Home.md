@@ -1,4 +1,4 @@
-# ATIVIDADE 1 - totorial de como fazer ola mundo do kotlin
+# ATIVIDADE 2 - totorial de como fazer ola mundo do kotlin
 
 ### primeiro passo abrir o navegador e criar uma conta no replit: https://replit.com/~
 
