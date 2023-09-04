@@ -72,13 +72,17 @@
 * Em seguida e so ir no dr java e execultar a acão usando "F2", se tudo estiver certo ele sera exebido na caixinha de texto do dr Java.
 
 ### Como criar variaveis em Java.
-* iremos usar so um das varias variaveis de Java que sera "string"
-* Para execultar ela iremo colocar o seguinte comando no dr Java:
+
 
     public class Main {
         public static void main(String[] args) {
         String ola = "Ola mundo"; // criar uma variavel de texto
         System.out.println(ola); // imprimir a varaiavel na tela }}
+
+* iremos usar so um das varias variaveis de Java que sera "string"
+* Para execultar ela iremo colocar o comando citado acima no dr Java:
+* Para execultar e compilar vamos fazer o mesmo que fizemos para compilar anteriormente.
+* Se tudo der certo ira ser exibido na caixinha de texto abaixo no Dr Java.
 
 
 
