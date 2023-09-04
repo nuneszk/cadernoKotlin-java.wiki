@@ -90,6 +90,7 @@
        println(n1);
        Resultado: 5
 
+* Como podemos ver no kotlin e bem mais pratico do que em programaçaão java.
 
 
 
