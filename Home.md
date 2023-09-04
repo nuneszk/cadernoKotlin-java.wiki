@@ -84,6 +84,13 @@
 * Para execultar e compilar vamos fazer o mesmo que fizemos para compilar anteriormente.
 * Se tudo der certo ira ser exibido na caixinha de texto abaixo no Dr Java.
 
+### Para criar variaveis em kotlin iremos colocar o seguinte codigo
+
+    var n1=5;
+       println(n1);
+       Resultado: 5
+
+
 
 
 
